@@ -31,7 +31,7 @@ export const mainNav: NavItem[] = [
   { label: 'EduTech', href: '/edutech/' },
   { label: 'Academy', href: '/academy/', children: [
     { label: 'Digital Academy', href: '/academy/', description: 'Practical digital skills courses' },
-    { label: 'Islamic Academy (coming soon)', href: '/islamic-academy/', description: 'Faith and modern learning together' },
+    { label: 'Ilelah Islamic Academy (coming soon)', href: '/islamic-academy/', description: 'Faith and modern learning together' },
   ] },
   { label: 'Portfolio', href: '/portfolio/' },
   { label: 'About', href: '/about/', children: [
@@ -46,7 +46,7 @@ export const mainNav: NavItem[] = [
 export const footerNav: { heading: string; links: NavLink[] }[] = [
   {
     heading: 'Services',
-    links: [...serviceLinks, { label: 'EduTech and CBT', href: '/edutech/' }, { label: 'Digital Academy', href: '/academy/' }, { label: 'Islamic Academy (coming soon)', href: '/islamic-academy/' }],
+    links: [...serviceLinks, { label: 'EduTech and CBT', href: '/edutech/' }, { label: 'Digital Academy', href: '/academy/' }, { label: 'Ilelah Islamic Academy (coming soon)', href: '/islamic-academy/' }],
   },
   {
     heading: 'Company',

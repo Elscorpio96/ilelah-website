@@ -46,7 +46,7 @@ export const site = {
    * (for example 'Ilelah International Islamic Academy') once chosen.
    */
   islamicAcademy: {
-    name: null as string | null,
+    name: 'Ilelah Islamic Academy' as string | null,
     workingTitle: 'Islamic Academy',
   },
 

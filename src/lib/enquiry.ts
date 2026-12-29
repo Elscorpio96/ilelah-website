@@ -18,7 +18,7 @@ export const SERVICE_OPTIONS = [
   { value: 'cctv', label: 'CCTV and security cameras' },
   { value: 'ai', label: 'AI and automation' },
   { value: 'training', label: 'Digital Academy training' },
-  { value: 'islamic-academy', label: 'Islamic Academy: register interest' },
+  { value: 'islamic-academy', label: 'Ilelah Islamic Academy: register interest' },
   { value: 'careers', label: 'Jobs, internships and careers' },
   { value: 'partnership', label: 'Partnerships and collaboration' },
   { value: 'other', label: 'Something else' },
